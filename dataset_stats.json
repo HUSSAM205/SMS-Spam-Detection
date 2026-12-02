@@ -1,0 +1,68 @@
+{
+  "source": {
+    "url": "https://archive.ics.uci.edu/static/public/228/sms+spam+collection.zip",
+    "doi": "https://doi.org/10.24432/C5CC84",
+    "license": "CC BY 4.0"
+  },
+  "validation": {
+    "file_sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+    "sha256_matches_official": true,
+    "total_messages": 5574,
+    "label_counts": {
+      "ham": 4827,
+      "spam": 747
+    },
+    "invalid_labels": [],
+    "missing_text": 0,
+    "empty_text": 0,
+    "malformed_lines": [],
+    "problems": []
+  },
+  "deduplication": {
+    "rows_before": 5574,
+    "missing_or_empty_removed": 0,
+    "exact_duplicate_rows": 403,
+    "conflicting_label_rows_removed": 0,
+    "duplicates_removed_total": 415,
+    "case_whitespace_only_variants": 12,
+    "duplicates_removed_by_label": {
+      "ham": 310,
+      "spam": 105
+    },
+    "rows_after": 5159,
+    "label_counts_after": {
+      "ham": 4517,
+      "spam": 642
+    }
+  },
+  "split": {
+    "seed": 42,
+    "test_size": 0.15,
+    "raw": {
+      "n": 5574,
+      "ham": 4827,
+      "spam": 747,
+      "spam_pct": 13.4
+    },
+    "deduplicated": {
+      "n": 5159,
+      "ham": 4517,
+      "spam": 642,
+      "spam_pct": 12.44
+    },
+    "train": {
+      "n": 4385,
+      "ham": 3839,
+      "spam": 546,
+      "spam_pct": 12.45
+    },
+    "test": {
+      "n": 774,
+      "ham": 678,
+      "spam": 96,
+      "spam_pct": 12.4
+    },
+    "train_test_text_overlap": 0
+  },
+  "always_ham_accuracy_raw": 0.866
+}

@@ -1,0 +1,3 @@
+model,false_negative,false_positive
+logistic_regression,6,3
+naive_bayes,5,2

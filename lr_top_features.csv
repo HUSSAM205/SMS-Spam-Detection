@@ -1,0 +1,81 @@
+model,class,rank,feature,coefficient,abs_coefficient
+"final LR (Word (1,2) + char_wb (2,5) TF-IDF)",spam,1,word:<phone>,11.526244876475003,11.526244876475003
+"final LR (Word (1,2) + char_wb (2,5) TF-IDF)",spam,2,word:<url>,7.46526953915817,7.46526953915817
+"final LR (Word (1,2) + char_wb (2,5) TF-IDF)",spam,3,word:to <num>,6.797576381433554,6.797576381433554
+"final LR (Word (1,2) + char_wb (2,5) TF-IDF)",spam,4,word:£,6.62625553555109,6.62625553555109
+"final LR (Word (1,2) + char_wb (2,5) TF-IDF)",spam,5,word:£ <num>,5.998192903246371,5.998192903246371
+"final LR (Word (1,2) + char_wb (2,5) TF-IDF)",spam,6,char:<phone> ,5.94418705963311,5.94418705963311
+"final LR (Word (1,2) + char_wb (2,5) TF-IDF)",spam,7,char: <phone> ,5.94418705963311,5.94418705963311
+"final LR (Word (1,2) + char_wb (2,5) TF-IDF)",spam,8,char: <phone>,5.94418705963311,5.94418705963311
+"final LR (Word (1,2) + char_wb (2,5) TF-IDF)",spam,9,word:call <phone>,5.785012430376019,5.785012430376019
+"final LR (Word (1,2) + char_wb (2,5) TF-IDF)",spam,10,char:<url> ,4.171470429031399,4.171470429031399
+"final LR (Word (1,2) + char_wb (2,5) TF-IDF)",spam,11,char: <url> ,4.171470429031399,4.171470429031399
+"final LR (Word (1,2) + char_wb (2,5) TF-IDF)",spam,12,char: <url>,4.171470429031399,4.171470429031399
+"final LR (Word (1,2) + char_wb (2,5) TF-IDF)",spam,13,word:txt,4.1712362820424795,4.1712362820424795
+"final LR (Word (1,2) + char_wb (2,5) TF-IDF)",spam,14,char:xt,4.088508591048778,4.088508591048778
+"final LR (Word (1,2) + char_wb (2,5) TF-IDF)",spam,15,word:<num>,3.8778424004928986,3.8778424004928986
+"final LR (Word (1,2) + char_wb (2,5) TF-IDF)",spam,16,word:call,3.803353645862875,3.803353645862875
+"final LR (Word (1,2) + char_wb (2,5) TF-IDF)",spam,17,word:text,3.6754752656320573,3.6754752656320573
+"final LR (Word (1,2) + char_wb (2,5) TF-IDF)",spam,18,char:0p,3.641621118936619,3.641621118936619
+"final LR (Word (1,2) + char_wb (2,5) TF-IDF)",spam,19,char:xt ,3.476000604317162,3.476000604317162
+"final LR (Word (1,2) + char_wb (2,5) TF-IDF)",spam,20,char:£ ,3.3209207564782774,3.3209207564782774
+"final LR (Word (1,2) + char_wb (2,5) TF-IDF)",ham,1,word:i,-5.516952766453995,5.516952766453995
+"final LR (Word (1,2) + char_wb (2,5) TF-IDF)",ham,2,char:..,-3.3649836929573653,3.3649836929573653
+"final LR (Word (1,2) + char_wb (2,5) TF-IDF)",ham,3,word:me,-3.158365694272457,3.158365694272457
+"final LR (Word (1,2) + char_wb (2,5) TF-IDF)",ham,4,char:i ,-2.940209238092573,2.940209238092573
+"final LR (Word (1,2) + char_wb (2,5) TF-IDF)",ham,5,word:my,-2.7622027396482314,2.7622027396482314
+"final LR (Word (1,2) + char_wb (2,5) TF-IDF)",ham,6,char: i ,-2.7481092439424466,2.7481092439424466
+"final LR (Word (1,2) + char_wb (2,5) TF-IDF)",ham,7,char: i,-2.417591863040276,2.417591863040276
+"final LR (Word (1,2) + char_wb (2,5) TF-IDF)",ham,8,word:your call,-2.3798672233322082,2.3798672233322082
+"final LR (Word (1,2) + char_wb (2,5) TF-IDF)",ham,9,char:.. ,-2.0253341986228386,2.0253341986228386
+"final LR (Word (1,2) + char_wb (2,5) TF-IDF)",ham,10,char:...,-1.8388369436857268,1.8388369436857268
+"final LR (Word (1,2) + char_wb (2,5) TF-IDF)",ham,11,char::),-1.7468578583529737,1.7468578583529737
+"final LR (Word (1,2) + char_wb (2,5) TF-IDF)",ham,12,char: me ,-1.7192605670893706,1.7192605670893706
+"final LR (Word (1,2) + char_wb (2,5) TF-IDF)",ham,13,word:am,-1.6551031497448259,1.6551031497448259
+"final LR (Word (1,2) + char_wb (2,5) TF-IDF)",ham,14,word:that,-1.6548510990844736,1.6548510990844736
+"final LR (Word (1,2) + char_wb (2,5) TF-IDF)",ham,15,char:my ,-1.6177841474740227,1.6177841474740227
+"final LR (Word (1,2) + char_wb (2,5) TF-IDF)",ham,16,word:he,-1.594407985836961,1.594407985836961
+"final LR (Word (1,2) + char_wb (2,5) TF-IDF)",ham,17,char: h,-1.5800460507416538,1.5800460507416538
+"final LR (Word (1,2) + char_wb (2,5) TF-IDF)",ham,18,char: my ,-1.5581333892177407,1.5581333892177407
+"final LR (Word (1,2) + char_wb (2,5) TF-IDF)",ham,19,word:gt,-1.5557254001377072,1.5557254001377072
+"final LR (Word (1,2) + char_wb (2,5) TF-IDF)",ham,20,char:my,-1.5471323649977284,1.5471323649977284
+LR word uni+bigram (CV-best),spam,1,<phone>,23.325114606895806,23.325114606895806
+LR word uni+bigram (CV-best),spam,2,<url>,15.97094884742874,15.97094884742874
+LR word uni+bigram (CV-best),spam,3,to <num>,13.780570857796189,13.780570857796189
+LR word uni+bigram (CV-best),spam,4,£,12.272571626195196,12.272571626195196
+LR word uni+bigram (CV-best),spam,5,text,11.376581749517989,11.376581749517989
+LR word uni+bigram (CV-best),spam,6,txt,11.10368248169885,11.10368248169885
+LR word uni+bigram (CV-best),spam,7,£ <num>,10.978674919307975,10.978674919307975
+LR word uni+bigram (CV-best),spam,8,call <phone>,10.501921541704128,10.501921541704128
+LR word uni+bigram (CV-best),spam,9,free,9.987674365771092,9.987674365771092
+LR word uni+bigram (CV-best),spam,10,reply,9.084484988685372,9.084484988685372
+LR word uni+bigram (CV-best),spam,11,150p,8.498066379367115,8.498066379367115
+LR word uni+bigram (CV-best),spam,12,your,8.25289098108074,8.25289098108074
+LR word uni+bigram (CV-best),spam,13,call,8.078391121128963,8.078391121128963
+LR word uni+bigram (CV-best),spam,14,stop,7.938104466490452,7.938104466490452
+LR word uni+bigram (CV-best),spam,15,to,7.590008764654784,7.590008764654784
+LR word uni+bigram (CV-best),spam,16,mobile,7.583323694551289,7.583323694551289
+LR word uni+bigram (CV-best),spam,17,service,7.358411789957972,7.358411789957972
+LR word uni+bigram (CV-best),spam,18,tones,7.1253343450104705,7.1253343450104705
+LR word uni+bigram (CV-best),spam,19,<num> <num>,6.554504131846281,6.554504131846281
+LR word uni+bigram (CV-best),spam,20,from,6.533549810468367,6.533549810468367
+LR word uni+bigram (CV-best),ham,1,i,-10.726647806530682,10.726647806530682
+LR word uni+bigram (CV-best),ham,2,my,-5.529165281151443,5.529165281151443
+LR word uni+bigram (CV-best),ham,3,me,-5.237862210678648,5.237862210678648
+LR word uni+bigram (CV-best),ham,4,your call,-4.358798579474078,4.358798579474078
+LR word uni+bigram (CV-best),ham,5,that,-4.186313984609901,4.186313984609901
+LR word uni+bigram (CV-best),ham,6,gt,-3.676358155585125,3.676358155585125
+LR word uni+bigram (CV-best),ham,7,lt,-3.6583770944517395,3.6583770944517395
+LR word uni+bigram (CV-best),ham,8,work,-3.352827530365816,3.352827530365816
+LR word uni+bigram (CV-best),ham,9,lt gt,-3.281445127582047,3.281445127582047
+LR word uni+bigram (CV-best),ham,10,ok,-3.169975628586878,3.169975628586878
+LR word uni+bigram (CV-best),ham,11,he,-3.143806960342872,3.143806960342872
+LR word uni+bigram (CV-best),ham,12,then,-3.0452975389175676,3.0452975389175676
+LR word uni+bigram (CV-best),ham,13,but,-2.942412456996136,2.942412456996136
+LR word uni+bigram (CV-best),ham,14,k,-2.8302647786541395,2.8302647786541395
+LR word uni+bigram (CV-best),ham,15,its,-2.7502876561192697,2.7502876561192697
+LR word uni+bigram (CV-best),ham,16,got,-2.6808960230624166,2.6808960230624166
+LR word uni+bigram (CV-best),ham,17,it,-2.5801396487970454,2.5801396487970454
+LR word uni+bigram (CV-best),ham,18,how,-2.565815225676589,2.565815225676589
+LR word uni+bigram (CV-best),ham,19,da,-2.552114409085489,2.552114409085489
+LR word uni+bigram (CV-best),ham,20,i m,-2.549930364945293,2.549930364945293

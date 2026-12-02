@@ -1,0 +1,14 @@
+# Python >= 3.11 (the normaliser uses atomic regex groups introduced in 3.11)
+# Versions used and tested for this project:
+scikit-learn==1.9.1
+scipy==1.17.1
+numpy==2.4.6
+pandas==3.1.1
+joblib==1.6.0
+matplotlib==3.11.2
+streamlit==1.67.0
+# testing and notebook execution
+pytest==9.2.0
+nbformat==5.11.1
+nbconvert==7.17.2
+ipykernel==7.4.0

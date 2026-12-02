@@ -1,0 +1,45 @@
+{
+  "model": "naive_bayes",
+  "display_name": "Multinomial Naive Bayes",
+  "features": "word_char",
+  "feature_description": "Word (1-2) + character (char_wb) TF-IDF",
+  "feature_setting_description": "Word (1,2) + char_wb (2,4) TF-IDF",
+  "comparison_type": "independently_optimised",
+  "best_params": {
+    "clf__alpha": 0.03,
+    "features__char__ngram_range": [
+      2,
+      4
+    ]
+  },
+  "cv": {
+    "f1": {
+      "mean": 0.959905572600938,
+      "std": 0.014044303341374633
+    },
+    "precision": {
+      "mean": 0.979497418472528,
+      "std": 0.022659143184794783
+    },
+    "recall": {
+      "mean": 0.9413844870725605,
+      "std": 0.013759031300452612
+    },
+    "accuracy": {
+      "mean": 0.9901938426453819,
+      "std": 0.0035033732031328007
+    }
+  },
+  "train_size": 4385,
+  "train_spam": 546,
+  "random_seed": 42,
+  "cv_folds": 5,
+  "decision_threshold": 0.5,
+  "positive_class": "spam",
+  "classes": {
+    "0": "ham",
+    "1": "spam"
+  },
+  "sklearn_version": "1.9.1",
+  "trained_utc": "2026-11-27T20:59:04+00:00"
+}

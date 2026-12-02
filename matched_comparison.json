@@ -1,0 +1,184 @@
+{
+  "purpose": "controlled comparison: both algorithms use exactly the same preprocessing and TF-IDF settings and the same CV folds; each tunes only its own hyper-parameters",
+  "selection_rule": "highest mean of the two models' 5-fold CV spam F1 on the training set (ties: higher mean CV spam recall, then listing order); test set not used",
+  "selected_setting": "word_char_2-4",
+  "selected_setting_description": "Word (1,2) + char_wb (2,4) TF-IDF",
+  "feature_params": {
+    "features__char__ngram_range": [
+      2,
+      4
+    ]
+  },
+  "feature_settings_identical": true,
+  "feature_settings": {
+    "normalize__class": "SMSTextNormalizer",
+    "features__class": "FeatureUnion",
+    "features__char__class": "TfidfVectorizer",
+    "features__char__analyzer": "char_wb",
+    "features__char__binary": false,
+    "features__char__decode_error": "strict",
+    "features__char__dtype": "float64",
+    "features__char__encoding": "utf-8",
+    "features__char__input": "content",
+    "features__char__lowercase": false,
+    "features__char__max_df": 1.0,
+    "features__char__max_features": null,
+    "features__char__min_df": 2,
+    "features__char__ngram_range": [
+      2,
+      4
+    ],
+    "features__char__norm": "l2",
+    "features__char__preprocessor": "src.feature_extraction.char_preprocessor",
+    "features__char__smooth_idf": true,
+    "features__char__stop_words": null,
+    "features__char__strip_accents": null,
+    "features__char__sublinear_tf": true,
+    "features__char__token_pattern": "(?u)\\b\\w\\w+\\b",
+    "features__char__tokenizer": null,
+    "features__char__use_idf": true,
+    "features__char__vocabulary": null,
+    "features__n_jobs": null,
+    "features__transformer_names": [
+      "word",
+      "char"
+    ],
+    "features__transformer_weights": null,
+    "features__verbose": false,
+    "features__verbose_feature_names_out": true,
+    "features__word__class": "TfidfVectorizer",
+    "features__word__analyzer": "word",
+    "features__word__binary": false,
+    "features__word__decode_error": "strict",
+    "features__word__dtype": "float64",
+    "features__word__encoding": "utf-8",
+    "features__word__input": "content",
+    "features__word__lowercase": false,
+    "features__word__max_df": 1.0,
+    "features__word__max_features": null,
+    "features__word__min_df": 1,
+    "features__word__ngram_range": [
+      1,
+      2
+    ],
+    "features__word__norm": "l2",
+    "features__word__preprocessor": null,
+    "features__word__smooth_idf": true,
+    "features__word__stop_words": null,
+    "features__word__strip_accents": null,
+    "features__word__sublinear_tf": true,
+    "features__word__token_pattern": "<(?:url|email|phone|num)>|[\u00a3$\u20ac]|\\b\\w+\\b",
+    "features__word__tokenizer": null,
+    "features__word__use_idf": true,
+    "features__word__vocabulary": null
+  },
+  "n_features": {
+    "naive_bayes": 62409,
+    "logistic_regression": 62409
+  },
+  "classifier_params": {
+    "naive_bayes": {
+      "clf__alpha": 0.03
+    },
+    "logistic_regression": {
+      "clf__C": 30.0,
+      "clf__class_weight": "balanced"
+    }
+  },
+  "cv": {
+    "naive_bayes": {
+      "f1": {
+        "mean": 0.959905572600938,
+        "std": 0.014044303341374633
+      },
+      "recall": {
+        "mean": 0.9413844870725605,
+        "std": 0.013759031300452612
+      },
+      "precision": {
+        "mean": 0.979497418472528,
+        "std": 0.022659143184794783
+      },
+      "accuracy": {
+        "mean": 0.9901938426453819,
+        "std": 0.0035033732031328007
+      }
+    },
+    "logistic_regression": {
+      "f1": {
+        "mean": 0.9634802610732327,
+        "std": 0.003878284995341235
+      },
+      "recall": {
+        "mean": 0.9432193494578817,
+        "std": 0.013498526728431734
+      },
+      "precision": {
+        "mean": 0.9849046527445399,
+        "std": 0.00955259783374111
+      },
+      "accuracy": {
+        "mean": 0.9911060433295324,
+        "std": 0.0008532856070180046
+      }
+    }
+  },
+  "paired_cv": {
+    "setting": "word_char_2-4",
+    "setting_description": "Word (1,2) + char_wb (2,4) TF-IDF",
+    "selected_shared_setting": true,
+    "identical_feature_settings": true,
+    "nb_params": "{\"clf__alpha\": 0.03}",
+    "lr_params": "{\"clf__C\": 30.0, \"clf__class_weight\": \"balanced\"}",
+    "nb_f1": 0.959905572600938,
+    "lr_f1": 0.9634802610732327,
+    "lr_minus_nb_f1": 0.003574688472294851,
+    "lr_wins_folds_f1": 2,
+    "nb_wins_folds_f1": 3,
+    "paired_t_p_f1": 0.653144154589511,
+    "nb_recall": 0.9413844870725605,
+    "lr_recall": 0.9432193494578817,
+    "lr_minus_nb_recall": 0.00183486238532109,
+    "lr_wins_folds_recall": 1,
+    "nb_wins_folds_recall": 1,
+    "paired_t_p_recall": 0.7040000000000021,
+    "nb_precision": 0.979497418472528,
+    "lr_precision": 0.9849046527445399,
+    "lr_minus_nb_precision": 0.0054072342720118405,
+    "lr_wins_folds_precision": 2,
+    "nb_wins_folds_precision": 3,
+    "paired_t_p_precision": 0.6387732226290369
+  },
+  "cv_out_of_fold": {
+    "naive_bayes": {
+      "spam_f1": 0.9598506069094305,
+      "spam_recall": 0.9413919413919414,
+      "spam_precision": 0.979047619047619,
+      "fn": 32,
+      "fp": 11
+    },
+    "logistic_regression": {
+      "spam_f1": 0.9635173058933583,
+      "spam_recall": 0.9432234432234432,
+      "spam_precision": 0.9847036328871893,
+      "fn": 31,
+      "fp": 8
+    },
+    "mcnemar_lr_vs_nb": {
+      "a_correct_b_wrong": 14,
+      "a_wrong_b_correct": 10,
+      "p_value": 0.5412561893463135
+    },
+    "note": "pooled out-of-fold predictions on the training set; hyper-parameters were chosen on the same folds, so absolute values are slightly optimistic for both models alike"
+  },
+  "train_size": 4385,
+  "train_spam": 546,
+  "random_seed": 42,
+  "cv_folds": 5,
+  "decision_threshold": 0.5,
+  "model_files": {
+    "naive_bayes": "models/matched/naive_bayes.joblib",
+    "logistic_regression": "models/matched/logistic_regression.joblib"
+  },
+  "sklearn_version": "1.9.1"
+}

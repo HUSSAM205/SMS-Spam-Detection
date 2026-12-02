@@ -1,0 +1,31 @@
+{
+  "naive_bayes": {
+    "features": "word_char",
+    "params": {
+      "clf__alpha": 0.03,
+      "features__char__ngram_range": [
+        2,
+        4
+      ]
+    },
+    "feature_setting_description": "Word (1,2) + char_wb (2,4) TF-IDF",
+    "cv_f1_mean": 0.959905572600938,
+    "cv_recall_mean": 0.9413844870725605
+  },
+  "logistic_regression": {
+    "features": "word_char",
+    "params": {
+      "clf__C": 100.0,
+      "clf__class_weight": "balanced",
+      "features__char__ngram_range": [
+        2,
+        5
+      ]
+    },
+    "feature_setting_description": "Word (1,2) + char_wb (2,5) TF-IDF",
+    "cv_f1_mean": 0.9642772474211292,
+    "cv_recall_mean": 0.9413844870725605
+  },
+  "selection_metric": "mean cross-validated spam F1 (5-fold stratified, training set only)",
+  "note": "independently optimised: each model tunes its own feature setting, so the two finals may use different vectorizer settings; see matched_comparison.json for the controlled comparison with identical features"
+}

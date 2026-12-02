@@ -1,0 +1,415 @@
+{
+  "purpose": "additional robustness check; the official evaluation (test_metrics.json) is unchanged",
+  "primary_method": "char_wb_3_5",
+  "method_description": "cosine similarity of char_wb (3,5)-gram TF-IDF vectors of the normalised text",
+  "primary_threshold": 0.8,
+  "similarity_fitted_on": "training texts only (separate vectorizer; models are not involved)",
+  "test_size": 774,
+  "test_spam": 96,
+  "near_duplicates": {
+    "spam": 40,
+    "ham": 6,
+    "neighbour_has_same_label": 46,
+    "neighbour_has_other_label": 0
+  },
+  "counts_by_method_and_threshold": {
+    "char_wb_3_5": {
+      "0.70": {
+        "spam": 47,
+        "ham": 17
+      },
+      "0.75": {
+        "spam": 44,
+        "ham": 12
+      },
+      "0.80": {
+        "spam": 40,
+        "ham": 6
+      },
+      "0.85": {
+        "spam": 39,
+        "ham": 4
+      },
+      "0.90": {
+        "spam": 34,
+        "ham": 2
+      },
+      "0.95": {
+        "spam": 24,
+        "ham": 1
+      }
+    },
+    "word_1_2": {
+      "0.70": {
+        "spam": 44,
+        "ham": 17
+      },
+      "0.75": {
+        "spam": 43,
+        "ham": 12
+      },
+      "0.80": {
+        "spam": 40,
+        "ham": 12
+      },
+      "0.85": {
+        "spam": 37,
+        "ham": 6
+      },
+      "0.90": {
+        "spam": 31,
+        "ham": 4
+      },
+      "0.95": {
+        "spam": 19,
+        "ham": 1
+      }
+    }
+  },
+  "metrics_remove_all_near_duplicates": {
+    "independently_optimised": {
+      "naive_bayes": {
+        "full_test_set": {
+          "accuracy": 0.9909560723514211,
+          "spam_precision": 0.978494623655914,
+          "spam_recall": 0.9479166666666666,
+          "spam_f1": 0.9629629629629629,
+          "tn": 676,
+          "fp": 2,
+          "fn": 5,
+          "tp": 91,
+          "n": 774,
+          "n_spam": 96,
+          "n_ham": 678
+        },
+        "without_near_duplicates": {
+          "accuracy": 0.9903846153846154,
+          "spam_precision": 0.9622641509433962,
+          "spam_recall": 0.9107142857142857,
+          "spam_f1": 0.9357798165137615,
+          "tn": 670,
+          "fp": 2,
+          "fn": 5,
+          "tp": 51,
+          "n": 728,
+          "n_spam": 56,
+          "n_ham": 672
+        },
+        "near_duplicates_only": {
+          "accuracy": 1.0,
+          "spam_precision": 1.0,
+          "spam_recall": 1.0,
+          "spam_f1": 1.0,
+          "tn": 6,
+          "fp": 0,
+          "fn": 0,
+          "tp": 40,
+          "n": 46,
+          "n_spam": 40,
+          "n_ham": 6
+        }
+      },
+      "logistic_regression": {
+        "full_test_set": {
+          "accuracy": 0.9883720930232558,
+          "spam_precision": 0.967741935483871,
+          "spam_recall": 0.9375,
+          "spam_f1": 0.9523809523809523,
+          "tn": 675,
+          "fp": 3,
+          "fn": 6,
+          "tp": 90,
+          "n": 774,
+          "n_spam": 96,
+          "n_ham": 678
+        },
+        "without_near_duplicates": {
+          "accuracy": 0.9876373626373627,
+          "spam_precision": 0.9433962264150944,
+          "spam_recall": 0.8928571428571429,
+          "spam_f1": 0.9174311926605505,
+          "tn": 669,
+          "fp": 3,
+          "fn": 6,
+          "tp": 50,
+          "n": 728,
+          "n_spam": 56,
+          "n_ham": 672
+        },
+        "near_duplicates_only": {
+          "accuracy": 1.0,
+          "spam_precision": 1.0,
+          "spam_recall": 1.0,
+          "spam_f1": 1.0,
+          "tn": 6,
+          "fp": 0,
+          "fn": 0,
+          "tp": 40,
+          "n": 46,
+          "n_spam": 40,
+          "n_ham": 6
+        }
+      }
+    },
+    "controlled_matched_features": {
+      "naive_bayes": {
+        "full_test_set": {
+          "accuracy": 0.9909560723514211,
+          "spam_precision": 0.978494623655914,
+          "spam_recall": 0.9479166666666666,
+          "spam_f1": 0.9629629629629629,
+          "tn": 676,
+          "fp": 2,
+          "fn": 5,
+          "tp": 91,
+          "n": 774,
+          "n_spam": 96,
+          "n_ham": 678
+        },
+        "without_near_duplicates": {
+          "accuracy": 0.9903846153846154,
+          "spam_precision": 0.9622641509433962,
+          "spam_recall": 0.9107142857142857,
+          "spam_f1": 0.9357798165137615,
+          "tn": 670,
+          "fp": 2,
+          "fn": 5,
+          "tp": 51,
+          "n": 728,
+          "n_spam": 56,
+          "n_ham": 672
+        },
+        "near_duplicates_only": {
+          "accuracy": 1.0,
+          "spam_precision": 1.0,
+          "spam_recall": 1.0,
+          "spam_f1": 1.0,
+          "tn": 6,
+          "fp": 0,
+          "fn": 0,
+          "tp": 40,
+          "n": 46,
+          "n_spam": 40,
+          "n_ham": 6
+        }
+      },
+      "logistic_regression": {
+        "full_test_set": {
+          "accuracy": 0.9883720930232558,
+          "spam_precision": 0.967741935483871,
+          "spam_recall": 0.9375,
+          "spam_f1": 0.9523809523809523,
+          "tn": 675,
+          "fp": 3,
+          "fn": 6,
+          "tp": 90,
+          "n": 774,
+          "n_spam": 96,
+          "n_ham": 678
+        },
+        "without_near_duplicates": {
+          "accuracy": 0.9876373626373627,
+          "spam_precision": 0.9433962264150944,
+          "spam_recall": 0.8928571428571429,
+          "spam_f1": 0.9174311926605505,
+          "tn": 669,
+          "fp": 3,
+          "fn": 6,
+          "tp": 50,
+          "n": 728,
+          "n_spam": 56,
+          "n_ham": 672
+        },
+        "near_duplicates_only": {
+          "accuracy": 1.0,
+          "spam_precision": 1.0,
+          "spam_recall": 1.0,
+          "spam_f1": 1.0,
+          "tn": 6,
+          "fp": 0,
+          "fn": 0,
+          "tp": 40,
+          "n": 46,
+          "n_spam": 40,
+          "n_ham": 6
+        }
+      }
+    }
+  },
+  "metrics_remove_near_duplicate_spam_only": {
+    "independently_optimised": {
+      "naive_bayes": {
+        "full_test_set": {
+          "accuracy": 0.9909560723514211,
+          "spam_precision": 0.978494623655914,
+          "spam_recall": 0.9479166666666666,
+          "spam_f1": 0.9629629629629629,
+          "tn": 676,
+          "fp": 2,
+          "fn": 5,
+          "tp": 91,
+          "n": 774,
+          "n_spam": 96,
+          "n_ham": 678
+        },
+        "without_near_duplicates": {
+          "accuracy": 0.9904632152588556,
+          "spam_precision": 0.9622641509433962,
+          "spam_recall": 0.9107142857142857,
+          "spam_f1": 0.9357798165137615,
+          "tn": 676,
+          "fp": 2,
+          "fn": 5,
+          "tp": 51,
+          "n": 734,
+          "n_spam": 56,
+          "n_ham": 678
+        },
+        "near_duplicates_only": {
+          "accuracy": 1.0,
+          "spam_precision": 1.0,
+          "spam_recall": 1.0,
+          "spam_f1": 1.0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "tp": 40,
+          "n": 40,
+          "n_spam": 40,
+          "n_ham": 0
+        }
+      },
+      "logistic_regression": {
+        "full_test_set": {
+          "accuracy": 0.9883720930232558,
+          "spam_precision": 0.967741935483871,
+          "spam_recall": 0.9375,
+          "spam_f1": 0.9523809523809523,
+          "tn": 675,
+          "fp": 3,
+          "fn": 6,
+          "tp": 90,
+          "n": 774,
+          "n_spam": 96,
+          "n_ham": 678
+        },
+        "without_near_duplicates": {
+          "accuracy": 0.9877384196185286,
+          "spam_precision": 0.9433962264150944,
+          "spam_recall": 0.8928571428571429,
+          "spam_f1": 0.9174311926605505,
+          "tn": 675,
+          "fp": 3,
+          "fn": 6,
+          "tp": 50,
+          "n": 734,
+          "n_spam": 56,
+          "n_ham": 678
+        },
+        "near_duplicates_only": {
+          "accuracy": 1.0,
+          "spam_precision": 1.0,
+          "spam_recall": 1.0,
+          "spam_f1": 1.0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "tp": 40,
+          "n": 40,
+          "n_spam": 40,
+          "n_ham": 0
+        }
+      }
+    },
+    "controlled_matched_features": {
+      "naive_bayes": {
+        "full_test_set": {
+          "accuracy": 0.9909560723514211,
+          "spam_precision": 0.978494623655914,
+          "spam_recall": 0.9479166666666666,
+          "spam_f1": 0.9629629629629629,
+          "tn": 676,
+          "fp": 2,
+          "fn": 5,
+          "tp": 91,
+          "n": 774,
+          "n_spam": 96,
+          "n_ham": 678
+        },
+        "without_near_duplicates": {
+          "accuracy": 0.9904632152588556,
+          "spam_precision": 0.9622641509433962,
+          "spam_recall": 0.9107142857142857,
+          "spam_f1": 0.9357798165137615,
+          "tn": 676,
+          "fp": 2,
+          "fn": 5,
+          "tp": 51,
+          "n": 734,
+          "n_spam": 56,
+          "n_ham": 678
+        },
+        "near_duplicates_only": {
+          "accuracy": 1.0,
+          "spam_precision": 1.0,
+          "spam_recall": 1.0,
+          "spam_f1": 1.0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "tp": 40,
+          "n": 40,
+          "n_spam": 40,
+          "n_ham": 0
+        }
+      },
+      "logistic_regression": {
+        "full_test_set": {
+          "accuracy": 0.9883720930232558,
+          "spam_precision": 0.967741935483871,
+          "spam_recall": 0.9375,
+          "spam_f1": 0.9523809523809523,
+          "tn": 675,
+          "fp": 3,
+          "fn": 6,
+          "tp": 90,
+          "n": 774,
+          "n_spam": 96,
+          "n_ham": 678
+        },
+        "without_near_duplicates": {
+          "accuracy": 0.9877384196185286,
+          "spam_precision": 0.9433962264150944,
+          "spam_recall": 0.8928571428571429,
+          "spam_f1": 0.9174311926605505,
+          "tn": 675,
+          "fp": 3,
+          "fn": 6,
+          "tp": 50,
+          "n": 734,
+          "n_spam": 56,
+          "n_ham": 678
+        },
+        "near_duplicates_only": {
+          "accuracy": 1.0,
+          "spam_precision": 1.0,
+          "spam_recall": 1.0,
+          "spam_f1": 1.0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "tp": 40,
+          "n": 40,
+          "n_spam": 40,
+          "n_ham": 0
+        }
+      }
+    }
+  },
+  "limitations": [
+    "lexical similarity only: paraphrases are not detected; short stock ham phrases count as near-duplicates",
+    "the threshold is a judgement call; see the sensitivity table",
+    "the filtered test set is smaller and harder, not a random sample of future spam",
+    "training-set near-duplicates also make cross-validation optimistic; not corrected here"
+  ]
+}
